@@ -136,6 +136,7 @@ Không có AI vẫn dùng được hầu hết tính năng. Muốn bấm một n
 
 ### Gặp trục trặc
 - Không mở được: cài "Microsoft Edge WebView2 Runtime" từ trang của Microsoft.
+- Mở lên thấy cửa sổ trắng: cập nhật "Microsoft Edge WebView2 Runtime" (tải bản Evergreen tại https://developer.microsoft.com/microsoft-edge/webview2/), khởi động lại máy rồi mở lại.
 - Không nhận được bản tin: kiểm tra máy có bật vào giờ đó, mở mục Spam trong Gmail.
 - AI báo lỗi: chờ vài phút rồi thử lại, hoặc bấm nút ChatGPT, Claude, Gemini để dán tay.
 - Kiểm tra máy: Start Menu, Morning Career Brief, "Kiểm tra máy".
