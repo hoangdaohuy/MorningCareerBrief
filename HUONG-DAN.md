@@ -59,11 +59,36 @@ Nên chọn mẫu nào:
 
 ⚠ CV là ảnh chụp hoặc ảnh scan thì không đọc được. Ứng dụng không tự viết hay dịch nội dung CV.
 
+### Việc đáng xem nhất
+Khi đã bật đưa thư thông báo việc làm vào bản tin, trang Hôm nay chọn tối đa 5 việc hợp với CV và từ khoá, kèm "Hợp" và "Cần xem".
+- App chỉ đọc được tiêu đề tin, chưa đọc mô tả công việc. Mở tin rồi mới quyết định.
+- Bấm "Bỏ qua vì…" để app hạ các việc tương tự ở lần sau.
+- Bấm "Làm hồ sơ", dán mô tả công việc, rồi chọn thư ứng tuyển, CV sát JD hoặc 20 câu luyện phỏng vấn. "Kiểm thông tin lạ" chỉ ra số, tên không có trong CV hay JD.
+App không tự nộp đơn thay bạn.
+
+### Nên làm gì? (với thư cần xử lý)
+Trên trang Hôm nay, cạnh mỗi thư có nút "💡 Nên làm gì?". Bấm vào để biết người gửi muốn gì, vai trò của bạn, việc nên làm ngay và có sẵn bản nháp trả lời.
+- Có key AI: bấm "Hỏi AI ngay". Chưa có: bấm ChatGPT, Claude hoặc Gemini rồi dán (Ctrl+V).
+- Thư công việc: nút "Copilot công ty" chép sẵn yêu cầu để bạn dán. Chỉ được bảo vệ khi đăng nhập bằng tài khoản công ty hoặc trường (thấy khiên xanh). Copilot cá nhân thì không chắc.
+- "Tệp nên xem" chỉ tìm theo tên tệp, trong các thư mục bạn đã cho phép.
+
+⚠ Nội dung thư chỉ gửi cho AI khi bạn bấm. Email, số điện thoại được che, tên người và việc công ty thì không. Phần ý ngầm là AI suy đoán.
+
+Thư nào được lấy: chỉ Hộp thư đến 3 ngày gần nhất, bỏ quảng cáo và thư bạn tự gửi. Trong Cài đặt bạn chọn được:
+- Thư có việc cần làm (mặc định): phỏng vấn, lịch hẹn, hạn chót, xin xác nhận, hoá đơn.
+- Cả mọi thư người khác gửi thẳng cho bạn.
+- Chỉ thư khớp ô "Ưu tiên" (tên người, địa chỉ, chữ trong tiêu đề).
+- Ô "AI không được đọc": thư khớp vẫn hiện trong bản tin nhưng không gửi cho AI khi tạo bản tin.
+
+Trong email bản tin hằng ngày, mỗi thư có dòng 👉 gợi ý:
+- Mặc định là gợi ý chung theo loại thư, không gửi gì ra ngoài.
+- Muốn AI đọc và khuyên riêng: Cài đặt, tích "Cho AI đọc tối đa 5 thư đó". Cần key AI. Mỗi lần tạo bản tin dùng một lượt gọi.
+
 ### So CV với tin tuyển dụng
 1. Vào Việc làm, mở "So CV với JD" (JD là tin tuyển dụng).
 2. Dán hoặc kéo thả CV và tin tuyển dụng, bấm "So khớp".
 
-⚠ Điểm số chỉ đếm từ khoá kỹ năng. Nó KHÔNG phải khả năng trúng tuyển.
+⚠ App chỉ đếm từ khoá trong JD có thấy trong CV (ví dụ 5/8). Đó KHÔNG phải khả năng trúng tuyển.
 
 ### Theo dõi nơi đã nộp
 1. Vào Theo dõi, bấm "+ Thêm", ghi công ty, vị trí, ngày nhắc.
@@ -131,14 +156,16 @@ Tác giả không có máy chủ, không theo dõi bạn. CV, danh sách theo d�
 - Trang tuyển dụng: chỉ mở trong trình duyệt khi bạn bấm.
 - Gmail, Google Calendar: khi bạn liên kết.
 - Link trang web bạn dán để tóm tắt: ứng dụng tải trang đó. Link Facebook, LinkedIn, Threads thì không tự đọc.
-- Gemini hoặc Claude: khi bạn dùng AI. Nếu đã lưu key và đang tick "AI chọn 3 tin", mỗi bản tin gửi tiêu đề tin, nghề, nơi ở, từ khoá.
+- Gemini hoặc Claude (bằng key của bạn): khi bạn dùng AI. Nội dung được gửi đi là đúng phần bạn đưa vào việc đó: CV và tin tuyển dụng khi so khớp hoặc soạn thư; nội dung thư và tệp khi bạn bấm Tóm tắt hoặc "Nên làm gì?". Nếu đã lưu key và đang tick "AI chọn 3 tin", mỗi bản tin gửi tiêu đề tin, nghề, nơi ở, từ khoá.
+- Nếu bạn bật cho AI tự đọc thư cần xử lý (mặc định tắt), nội dung tối đa 5 thư được gửi cho AI khi tạo bản tin. Số điện thoại và email được che trước khi gửi, còn các chi tiết khác thì không.
+- Nút ChatGPT, Claude, Gemini: chép nội dung vào bộ nhớ tạm và mở trang; bạn tự dán và gửi.
 
 Khi bạn bấm Gửi góp ý, tác giả nhận: email của bạn, số sao, nội dung, ảnh, vai trò, cỡ chữ, phiên bản và mã máy. Chỉ dùng để trả lời và sửa lỗi. Muốn xoá, gửi yêu cầu cho tác giả.
 
 ### Điều khoản sử dụng
 1. Ứng dụng miễn phí, cung cấp nguyên trạng, có thể có lỗi.
 2. Tin tức và tin tuyển dụng thuộc về trang gốc. Kiểm tra trang gốc trước khi nộp hồ sơ. Không chuyển tiền cho nơi tuyển dụng.
-3. Điểm khớp CV và nội dung AI chỉ để tham khảo. Thông tin BHXH, thuế cần kiểm tra lại với cơ quan chức năng.
+3. Kết quả so CV và nội dung AI chỉ để tham khảo. Thông tin BHXH, thuế cần kiểm tra lại với cơ quan chức năng.
 4. Bạn tự giữ mật khẩu, key và tuân thủ điều khoản của dịch vụ bạn kết nối.
 5. Trong phạm vi pháp luật cho phép, tác giả không chịu trách nhiệm về thiệt hại do việc dùng ứng dụng.
 6. Ứng dụng độc lập, không được LinkedIn, Google, Anthropic, OpenAI, Meta hay các trang tuyển dụng bảo trợ.
