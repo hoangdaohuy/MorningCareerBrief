@@ -14,7 +14,7 @@ Mỗi sáng phải tự dò email thông báo việc làm, soạn lại CV cho t
 3. Mở `MorningCareerBrief-Setup.exe`.
 4. Windows báo "Windows protected your PC" vì app **chưa ký số**: đối chiếu SHA-256 ghi ở trang Releases, nếu khớp và bạn đồng ý thì bấm **More info → Run anyway**.
 
-**Máy công ty chặn cài đặt, không có quyền admin?** Tải `MorningCareerBrief-Portable.zip` ở cùng trang Releases, giải nén ra rồi mở `MorningCareerBrief.exe` chạy luôn — không cần cài, không cần admin, không ghi gì vào Registry.
+**Máy công ty chặn cài đặt, không có quyền admin?** Tải `MorningCareerBrief-Portable.zip` ở cùng trang Releases, giải nén ra (để nguyên cả thư mục, ví dụ để ở Desktop) rồi mở `MorningCareerBrief.exe` chạy luôn — giống hệt kiểu bạn hay tải **Unikey bản portable** về dùng khi máy công ty chặn cài đặt: không cần cài, không cần admin, không ghi gì vào Registry, IT không thấy là "cài phần mềm". Lưu ý: đừng tách file `.exe` ra khỏi thư mục `_internal` đi kèm — hai cái phải nằm chung một chỗ mới chạy được.
 
 Dù chọn cách nào, hãy xin phép IT trước khi dùng trên máy công ty. Hướng dẫn đầy đủ: [HUONG-DAN.md](HUONG-DAN.md).
 
