@@ -1,20 +1,22 @@
 # ☀ Morning Career Brief
 
-**App Windows miễn phí cho người đang đi làm và tìm việc:** bản tin việc cần làm mỗi sáng, tạo CV, nhớ giúp bạn đã nộp đâu.
+Mỗi sáng phải tự dò email thông báo việc làm, soạn lại CV cho từng chỗ ứng tuyển, rồi quên mất đã nộp đâu rồi — **app Windows miễn phí** này làm giúp bạn ba việc đó, chạy ngay trên máy, không cần đăng ký, không gửi dữ liệu đi đâu nếu bạn không bật AI.
 
-### [⬇ TẢI VỀ](https://github.com/hoangdaohuy/MorningCareerBrief/releases/latest) · Windows 10/11 · không cần đăng ký
+### [⬇ TẢI VỀ](https://github.com/hoangdaohuy/MorningCareerBrief/releases/latest) · Windows 10/11 · miễn phí · không cần đăng ký
 
 ![Chạy thử: nhập 3 thông tin, kéo CV cũ vào, xem bản tin](anh/demo.gif)
 
-*App thật chạy với dữ liệu giả định. [Xem video đầy đủ có lời giải thích](https://www.linkedin.com/feed/update/urn:li:activity:7542446665958572032/) (phần bản tin nhà máy trong video là ý tưởng, chưa có trong app).*
+▶️ [**Xem video giới thiệu (90 giây, có lời giải thích)**](video/gioi-thieu.mp4) — bấm vào để GitHub phát ngay trên trình duyệt. *(App thật chạy với dữ liệu giả định; phần "bản tin nhà máy" trong video là ý tưởng, chưa có trong app. Bản gốc có bình luận: [đăng trên LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7542446665958572032/).)*
 
-## Cài trong 4 bước
+## Cài trong 4 bước — hoặc không cần cài
 1. Tải tệp `MorningCareerBrief-1.0.0.zip` ở trang [Releases](https://github.com/hoangdaohuy/MorningCareerBrief/releases/latest).
 2. Chuột phải vào tệp, chọn **Extract All** (Giải nén).
 3. Mở `MorningCareerBrief-Setup.exe`.
 4. Windows báo "Windows protected your PC" vì app **chưa ký số**: đối chiếu SHA-256 ghi ở trang Releases, nếu khớp và bạn đồng ý thì bấm **More info → Run anyway**.
 
-Máy công ty: hãy xin phép IT trước khi cài. Hướng dẫn đầy đủ: [HUONG-DAN.md](HUONG-DAN.md).
+**Máy công ty chặn cài đặt, không có quyền admin?** Tải `MorningCareerBrief-Portable.zip` ở cùng trang Releases, giải nén ra rồi mở `MorningCareerBrief.exe` chạy luôn — không cần cài, không cần admin, không ghi gì vào Registry.
+
+Dù chọn cách nào, hãy xin phép IT trước khi dùng trên máy công ty. Hướng dẫn đầy đủ: [HUONG-DAN.md](HUONG-DAN.md).
 
 ## Làm được gì
 
