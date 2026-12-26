@@ -1,31 +1,55 @@
-# Morning Career Brief
+# ☀ Morning Career Brief
 
-Ứng dụng Windows miễn phí cho người đi làm, sinh viên và HR: bản tin việc làm mỗi sáng, tạo CV, theo dõi nơi đã ứng tuyển, soạn bài đăng.
+**App Windows miễn phí cho người đang đi làm và tìm việc:** bản tin việc cần làm mỗi sáng, tạo CV, nhớ giúp bạn đã nộp đâu.
 
-*Free Windows app for job seekers in Vietnam: daily job brief, CV builder, application tracker, post drafting. UI in Vietnamese.*
+### [⬇ TẢI VỀ](https://github.com/hoangdaohuy/MorningCareerBrief/releases/latest) · Windows 10/11 · không cần đăng ký
 
-## Tải về
-Vào mục **Releases**, tải `MorningCareerBrief-dung-thu.zip`. Cần Windows 10/11. Cách cài: [HUONG-DAN.md](HUONG-DAN.md).
+![Chạy thử: nhập 3 thông tin, kéo CV cũ vào, xem bản tin](anh/demo.gif)
 
-Bộ cài chưa ký số nên Windows SmartScreen có thể cảnh báo. Chỉ tải từ trang này và đối chiếu SHA-256 ghi trong Release.
+*App thật chạy với dữ liệu giả định. [Xem video đầy đủ có lời giải thích](https://www.linkedin.com/feed/update/urn:li:activity:7542446665958572032/) (phần bản tin nhà máy trong video là ý tưởng, chưa có trong app).*
+
+## Cài trong 4 bước
+1. Tải tệp `MorningCareerBrief-1.0.0.zip` ở trang [Releases](https://github.com/hoangdaohuy/MorningCareerBrief/releases/latest).
+2. Chuột phải vào tệp, chọn **Extract All** (Giải nén).
+3. Mở `MorningCareerBrief-Setup.exe`.
+4. Windows báo "Windows protected your PC" vì app **chưa ký số**: đối chiếu SHA-256 ghi ở trang Releases, nếu khớp và bạn đồng ý thì bấm **More info → Run anyway**.
+
+Máy công ty: hãy xin phép IT trước khi cài. Hướng dẫn đầy đủ: [HUONG-DAN.md](HUONG-DAN.md).
 
 ## Làm được gì
-- Bản tin sáng hoặc tối: tin nghề, việc làm, việc cần làm trong ngày
-- CV: 5 mẫu, xuất Word và PDF, tự điền từ CV cũ
-- 5 việc đáng xem, lọc từ thư thông báo việc làm của bạn (so theo tiêu đề)
-- So CV với tin tuyển dụng theo từ khoá kỹ năng; nháp thư ứng tuyển và câu hỏi phỏng vấn
-- Nút "Nên làm gì?" cho thư cần xử lý: gợi ý việc làm ngay và nháp trả lời (cần AI)
-- Bảng theo dõi ứng tuyển, mở nhanh các trang tuyển dụng
-- Soạn bài LinkedIn, Facebook, Threads (AI là tuỳ chọn, dùng key của bạn)
 
-## Giới hạn
-- Đọc CV cũ là đoán theo mốc thời gian, cần soát lại. Không đọc được CV dạng ảnh.
-- So CV chỉ đếm từ khoá, không phải khả năng trúng tuyển. Một số cách viết có thể bị bỏ sót.
-- Ứng dụng không tự lấy tin từ trang tuyển dụng: việc làm vào bản tin qua email thông báo bạn đăng ký.
-- Ứng dụng không tự đăng bài, không tự nộp đơn, không đăng nhập mạng xã hội thay bạn.
+| | |
+|---|---|
+| ☀ **Bản tin sáng hoặc tối:** tin nghề, việc làm, việc cần làm, thư cần xử lý | <img src="anh/1-ban-tin.png" width="420" alt="Bản tin sáng"> |
+| 📄 **Tạo CV:** tự điền từ CV cũ, 5 mẫu, xuất Word và PDF | <img src="anh/3-cvmake.png" width="420" alt="Tạo CV"> |
+| 📋 **Theo dõi ứng tuyển:** ngày nhắc, xuất Excel (CSV) | <img src="anh/4-board.png" width="420" alt="Theo dõi ứng tuyển"> |
+| 🔎 **Tìm việc nhanh:** mở các trang tuyển dụng với vị trí đã điền | <img src="anh/2-jobs.png" width="420" alt="Việc làm"> |
 
-## Quyền riêng tư và điều khoản
-Xem cuối [HUONG-DAN.md](HUONG-DAN.md). Ứng dụng độc lập, không được LinkedIn, Google, Anthropic, OpenAI, Meta hay các trang tuyển dụng bảo trợ.
+Ngoài ra: so từ khoá CV với tin tuyển dụng, nháp thư ứng tuyển, gợi ý trả lời thư (cần AI), soạn bài đăng.
 
-## Góp ý
-Mở **Issues**, hoặc bấm "Góp ý" trong ứng dụng. Đừng dán CV thật, email hay số điện thoại vào Issues.
+## 🧰 Không được cài app? Dùng vài dòng lệnh PowerShell
+Công ty đã cho dùng Copilot, Gemini, ChatGPT hoặc Claude thì bạn tự làm bản tin được: **[xem hướng dẫn](cong-cu/README.md)**. Không cần quyền admin. Hỏi IT trước khi dùng trên máy công ty.
+
+## Dữ liệu của bạn đi đâu?
+- CV và dữ liệu lưu trên máy bạn.
+- Đọc thư là tuỳ chọn, hiện chỉ hỗ trợ **Gmail cá nhân**, bằng mật khẩu ứng dụng của Google (bạn thu hồi được bất cứ lúc nào).
+- AI là tuỳ chọn. Khi bật, nội dung liên quan được gửi sang nhà cung cấp AI. Đừng đưa tài liệu mật hay thư công ty vào.
+- App không tự đăng bài, không tự nộp đơn.
+- Chi tiết: [PRIVACY.md](PRIVACY.md)
+
+## Giới hạn (nói trước)
+- Tự điền từ CV cũ là đoán, cần soát lại. Không đọc được CV dạng ảnh.
+- So CV chỉ đếm từ khoá, không phải khả năng trúng tuyển.
+- Việc làm vào bản tin qua email thông báo bạn đăng ký; app không tự lấy tin từ trang tuyển dụng.
+- Mã nguồn của app chưa công khai.
+
+## Góp một tay (không cần biết lập trình)
+- 🐞 [Báo lỗi hoặc đề xuất](https://github.com/hoangdaohuy/MorningCareerBrief/issues): một câu là đủ, mình đọc và trả lời tất cả.
+- 💬 [Hỏi đáp, khoe cách bạn dùng](https://github.com/hoangdaohuy/MorningCareerBrief/discussions)
+- ✍️ Sửa câu lệnh bản tin cho nghề của bạn rồi gửi lại.
+- ⭐ Thấy có ích thì bấm Star, hoặc gửi trang này cho một người đang tìm việc.
+
+Đừng dán CV thật, email hay số điện thoại vào Issues và Discussions.
+
+---
+*Free Windows app for job seekers in Vietnam: daily job brief, CV builder, application tracker, post drafting. UI in Vietnamese. Independent project, not affiliated with LinkedIn, Google, Anthropic, OpenAI, Microsoft, Meta or any job board.*
