@@ -19,13 +19,14 @@ Mỗi sáng phải tự dò email thông báo việc làm, soạn lại CV cho t
 Dù chọn cách nào, hãy xin phép IT trước khi dùng trên máy công ty. Hướng dẫn đầy đủ: [HUONG-DAN.md](HUONG-DAN.md).
 
 ## Làm được gì
+Phần mềm tìm việc làm, tạo CV online miễn phí và theo dõi đơn ứng tuyển — gộp chung trong một app Windows, không cần dùng nhiều trang web hay file Excel riêng lẻ.
 
 | | |
 |---|---|
 | ☀ **Bản tin sáng hoặc tối:** tin nghề, việc làm, việc cần làm, thư cần xử lý | <img src="anh/1-ban-tin.png" width="420" alt="Bản tin sáng"> |
-| 📄 **Tạo CV:** tự điền từ CV cũ, 5 mẫu, xuất Word và PDF | <img src="anh/3-cvmake.png" width="420" alt="Tạo CV"> |
-| 📋 **Theo dõi ứng tuyển:** ngày nhắc, xuất Excel (CSV) | <img src="anh/4-board.png" width="420" alt="Theo dõi ứng tuyển"> |
-| 🔎 **Tìm việc nhanh:** mở các trang tuyển dụng với vị trí đã điền | <img src="anh/2-jobs.png" width="420" alt="Việc làm"> |
+| 📄 **Tạo CV (mẫu CV xin việc):** tự điền từ CV cũ, 5 mẫu, xuất Word và PDF | <img src="anh/3-cvmake.png" width="420" alt="Tạo CV"> |
+| 📋 **Theo dõi đơn ứng tuyển:** ngày nhắc, xuất Excel (CSV) | <img src="anh/4-board.png" width="420" alt="Theo dõi ứng tuyển"> |
+| 🔎 **Tìm việc làm nhanh:** mở các trang tuyển dụng với vị trí đã điền | <img src="anh/2-jobs.png" width="420" alt="Việc làm"> |
 
 Ngoài ra: so từ khoá CV với tin tuyển dụng, nháp thư ứng tuyển, gợi ý trả lời thư (cần AI), soạn bài đăng.
 
