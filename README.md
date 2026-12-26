@@ -55,3 +55,9 @@ Công ty đã cho dùng Copilot, Gemini, ChatGPT hoặc Claude thì bạn tự l
 
 ---
 *Free Windows app for job seekers in Vietnam: daily job brief, CV builder, application tracker, post drafting. UI in Vietnamese. Independent project, not affiliated with LinkedIn, Google, Anthropic, OpenAI, Microsoft, Meta or any job board.*
+
+*Kostenlose Windows-App für Jobsuche, Lebenslauf-Erstellung und Bewerbungsverfolgung. Die Benutzeroberfläche ist ausschließlich auf Vietnamesisch.*
+
+*Application Windows gratuite pour la recherche d'emploi, la création de CV et le suivi des candidatures. Interface uniquement en vietnamien.*
+
+*កម្មវិធី Windows ឥតគិតថ្លៃសម្រាប់ស្វែងរកការងារ បង្កើត CV និងតាមដានពាក្យសុំការងារ។ ចំណុចប្រទាក់ប្រើប្រាស់ជាភាសាវៀតណាមតែប៉ុណ្ណោះ។ (bản dịch Khmer bằng AI, chưa có người bản xứ kiểm tra lại)*
