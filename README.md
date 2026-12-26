@@ -6,7 +6,7 @@ Mỗi sáng phải tự dò email thông báo việc làm, soạn lại CV cho t
 
 ![Chạy thử: nhập 3 thông tin, kéo CV cũ vào, xem bản tin](anh/demo.gif)
 
-▶️ [**Xem video giới thiệu (90 giây, có lời giải thích)**](video/gioi-thieu.mp4) — bấm vào để GitHub phát ngay trên trình duyệt. *(App thật chạy với dữ liệu giả định; phần "bản tin nhà máy" trong video là ý tưởng, chưa có trong app. Bản gốc có bình luận: [đăng trên LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7542446665958572032/).)*
+▶️ **Video giới thiệu có lời giải thích:** [xem trên LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7542446665958572032/) (có bình luận), hoặc [tải trực tiếp từ repo này](video/gioi-thieu.mp4) nếu không mở được LinkedIn. *(App thật chạy với dữ liệu giả định; phần "bản tin nhà máy" trong video là ý tưởng, chưa có trong app.)*
 
 ## Cài trong 4 bước — hoặc không cần cài
 1. Tải tệp `MorningCareerBrief-1.0.0.zip` ở trang [Releases](https://github.com/hoangdaohuy/MorningCareerBrief/releases/latest).
