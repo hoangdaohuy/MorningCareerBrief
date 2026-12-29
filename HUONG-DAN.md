@@ -1,4 +1,4 @@
-# Morning Career Brief 1.0: Hướng dẫn sử dụng
+# Morning Career Brief 1.1: Hướng dẫn sử dụng
 
 Ứng dụng miễn phí cho Windows. Mỗi sáng gom tin việc làm cho bạn, giúp làm CV, theo dõi nơi đã nộp và soạn bài đăng.
 Không cần biết kỹ thuật. Không cần đăng ký.
@@ -27,6 +27,7 @@ Chữ nhỏ quá: bấm A+ ở góc dưới bên trái.
 
 ### Các mục bên trái
 - 🏠 Hôm nay: bản tin, việc cần làm, tìm trong thư và tệp.
+- 💬 Gom Tin Zalo: dán tin nhóm, ra ngay danh sách ai đặt hàng, ai chưa trả lời, máy nào hư.
 - 🔎 Việc làm: mở nhanh các trang tuyển dụng, so CV với tin tuyển dụng.
 - 📄 Tạo CV: làm CV, xuất Word hoặc PDF.
 - 📋 Theo dõi: nơi đã ứng tuyển, ngày cần nhắc.
@@ -107,6 +108,48 @@ Trong email bản tin hằng ngày, mỗi thư có dòng 👉 gợi ý:
 
 ⚠ Chỉ lưu thông tin ứng viên khi họ đồng ý, và xoá khi không còn cần.
 
+### Nhắc follow up hồ sơ
+Hồ sơ trong mục Theo dõi nằm yên quá lâu thì trang Hôm nay có một dòng nhắc, kèm việc nên làm và tin soạn sẵn. 17:30 mỗi ngày hiện thông báo một lần khi ứng dụng đang mở. Đổi giờ hoặc tắt ngay trong khung đó.
+
+## Gom Tin Zalo
+
+### Dùng thế nào
+1. Trong Zalo trên máy tính: chọn các tin cần gom, bấm Ctrl+C.
+2. Vào Gom Tin Zalo, chọn thẻ (Bán hàng, Lớp học, Tổ ca làm...), bấm "Dán tin vừa sao chép".
+3. Xem danh sách. Ứng dụng đoán sai thì bấm vào ô màu để sửa.
+4. Chép tin soạn sẵn, tự dán vào nhóm.
+
+Chưa có tin để thử: bấm "Xem ví dụ".
+
+### Có nhiều nhóm cùng loại
+Ví dụ bạn có Lớp 12A1 và Lớp 9A2.
+1. Gom tin nhóm thứ nhất, kéo xuống dưới, đặt tên nhóm rồi bấm "Lưu nhóm". Việc chưa xong được đưa vào bản tin.
+2. Ô dán trống lại, bạn dán tin nhóm tiếp theo rồi lưu như vậy. Lưu được tối đa 40 nhóm.
+3. Các nhóm đã lưu nằm ở cuối trang. Bấm "Xem, sửa" để mở lại, "Đổi tên" hoặc "Xoá". Sang mục khác rồi quay lại vẫn còn.
+4. Nhóm đó có tin mới: dán tin mới, gõ đúng tên nhóm cũ rồi bấm "Gộp vào". App giữ tin cũ, bỏ tin trùng, ai trả lời lại thì lấy câu sau cùng, và ghi trên thẻ ai vừa đổi, ví dụ "Yến: Làm được → Không".
+5. Chuyến khác, kỳ khác thì bấm "Lưu thành đợt mới" để hai lần không lẫn vào nhau. Muốn quay lại thì bấm "Bản trước" (giữ tối đa 5 bản), rồi bấm "Cập nhật".
+
+Nhóm đã lưu giữ cả đoạn tin và danh sách tên trên máy bạn, không gửi đi đâu. Xoá nhóm là xoá đoạn tin và việc chưa xong của nhóm đó.
+
+### Tự nhận tin vừa sao chép (mặc định tắt)
+Tick "Tự nhận tin vừa sao chép từ Zalo". Từ đó bạn chỉ cần Ctrl+C trong Zalo, ứng dụng hỏi "Gom vào đâu?", bấm một cái là xong.
+- Chỉ nhận đoạn có từ 2 tin trở lên, có giờ và tên người. Mật khẩu, tài liệu, chữ khác thì bỏ qua.
+- Đoạn vừa chép chỉ giữ tạm 10 phút trong máy, không lưu, không gửi đi.
+- Chỉ có trên Windows.
+
+### Cần key AI không?
+- Bán hàng, lớp học, ca làm, sản lượng giờ, bạn bè, việc được nhờ, bốc thăm: không cần key, đọc ngay trên máy.
+- Máy hư, chất lượng: cần key Gemini hoặc Claude của bạn. Bấm đọc thì đoạn bạn dán được gửi cho Google hoặc Anthropic. Key Gemini miễn phí thì Google có thể dùng nội dung để cải thiện sản phẩm, nên đừng dán tin mật của công ty.
+
+### Giữ an toàn cho tài khoản Zalo của bạn
+- Ứng dụng không đăng nhập Zalo, không quét, không điều khiển, không tự gửi tin. Bạn tự sao chép và tự gửi như bình thường.
+- Đừng đưa mật khẩu, mã đăng nhập, mã QR Zalo cho bất kỳ công cụ nào. Ứng dụng này không bao giờ hỏi.
+- Đừng gửi cùng một tin cho rất nhiều người trong thời gian ngắn, Zalo có thể coi là tin rác.
+- Tin nhóm có tên, số điện thoại của người khác. Chỉ gom phần cần dùng, xong thì bấm "Xoá hết".
+
+### Zalo Bot và Zalo OA (dành cho shop, công ty)
+Đa số người dùng không cần. Nút nhỏ ở cuối mục Gom Tin Zalo giải thích hai dịch vụ này và dẫn tới trang chính thức. Ứng dụng chưa nối với hai dịch vụ này.
+
 ## III. Tự động và AI (không bắt buộc)
 
 ### Liên kết Gmail
@@ -156,6 +199,7 @@ Tác giả không có máy chủ, không theo dõi bạn. CV, danh sách theo d�
 - Các báo (RSS): chỉ tải tin về rồi lọc trên máy, không gửi từ khoá hay nơi ở của bạn.
 - Trang tuyển dụng: chỉ mở trong trình duyệt khi bạn bấm.
 - Gmail, Google Calendar: khi bạn liên kết.
+- Zalo: không kết nối. Ứng dụng chỉ đọc đoạn tin bạn tự sao chép. Nhóm nào bạn bấm Lưu thì đoạn tin được giữ trên máy bạn, tới khi bạn xoá.
 - Link trang web bạn dán để tóm tắt: ứng dụng tải trang đó. Link Facebook, LinkedIn, Threads thì không tự đọc.
 - Gemini hoặc Claude (bằng key của bạn): khi bạn dùng AI. Nội dung được gửi đi là đúng phần bạn đưa vào việc đó: CV và tin tuyển dụng khi so khớp hoặc soạn thư; nội dung thư và tệp khi bạn bấm Tóm tắt hoặc "Nên làm gì?". Nếu đã lưu key và đang tick "AI chọn 3 tin", mỗi bản tin gửi tiêu đề tin, nghề, nơi ở, từ khoá.
 - Nếu bạn bật cho AI tự đọc thư cần xử lý (mặc định tắt), nội dung tối đa 5 thư được gửi cho AI khi tạo bản tin. Số điện thoại và email được che trước khi gửi, còn các chi tiết khác thì không.
@@ -169,7 +213,7 @@ Khi bạn bấm Gửi góp ý, tác giả nhận: email của bạn, số sao, n
 3. Kết quả so CV và nội dung AI chỉ để tham khảo. Thông tin BHXH, thuế cần kiểm tra lại với cơ quan chức năng.
 4. Bạn tự giữ mật khẩu, key và tuân thủ điều khoản của dịch vụ bạn kết nối.
 5. Trong phạm vi pháp luật cho phép, tác giả không chịu trách nhiệm về thiệt hại do việc dùng ứng dụng.
-6. Ứng dụng độc lập, không được LinkedIn, Google, Anthropic, OpenAI, Meta hay các trang tuyển dụng bảo trợ.
+6. Ứng dụng độc lập, không được LinkedIn, Google, Anthropic, OpenAI, Meta, Zalo hay các trang tuyển dụng bảo trợ.
 
 ## VI. Tác giả
 Đào Huy Hoàng. LinkedIn: https://www.linkedin.com/in/hoangdaohuy/  GitHub: https://github.com/hoangdaohuy

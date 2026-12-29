@@ -4,12 +4,29 @@ Mỗi sáng phải tự dò email thông báo việc làm, soạn lại CV cho t
 
 ### [⬇ TẢI VỀ](https://github.com/hoangdaohuy/MorningCareerBrief/releases/latest) · Windows 10/11 · miễn phí · không cần đăng ký
 
-![Chạy thử: nhập 3 thông tin, kéo CV cũ vào, xem bản tin](anh/demo.gif)
+![App 1.1 chạy với dữ liệu giả định: bản tin, Gom Tin Zalo, tạo CV, theo dõi hồ sơ](anh/demo.gif)
 
-▶️ **Video giới thiệu có lời giải thích:** [xem trên LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7542446665958572032/) (có bình luận), hoặc [tải trực tiếp từ repo này](video/gioi-thieu.mp4) nếu không mở được LinkedIn. *(App thật chạy với dữ liệu giả định; phần "bản tin nhà máy" trong video là ý tưởng, chưa có trong app.)*
+▶️ **Video giới thiệu có lời giải thích:** [xem trên LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7542446665958572032/) (có bình luận), hoặc [tải trực tiếp từ repo này](video/gioi-thieu.mp4) nếu không mở được LinkedIn. *(Quay bằng bản 1.0, app thật chạy với dữ liệu giả định; phần "bản tin nhà máy" trong video là ý tưởng, chưa có trong app.)*
+
+## 🆕 Mới trong bản 1.1
+**Gom Tin Zalo:** nhóm Zalo mấy chục tin, bạn chép rồi dán vào app, ra ngay danh sách.
+
+| | |
+|---|---|
+| 👩‍💼 **HR, tổ trưởng, cô giáo:** ai đăng ký, ai nghỉ, **ai chưa trả lời**, kèm tin nhắc soạn sẵn | <img src="anh/v11-1.png" width="300" alt="Ai chưa trả lời"> |
+| 🛒 **Bán hàng:** ai đặt gì, tổng bao nhiêu, đơn nào cần xem lại | <img src="anh/v11-2.png" width="300" alt="Gom đơn hàng"> |
+| 🏭 **Nhà máy:** chuyền nào chưa báo sản lượng, ghi "đạt" mà số còn thiếu | <img src="anh/v11-3.png" width="300" alt="Sản lượng từng giờ"> |
+| 🔄 **Nhóm có tin mới:** gộp thêm vào tin cũ, bỏ tin trùng, ghi rõ ai vừa đổi ý, quay lại được 5 bản trước | <img src="anh/v11-4.png" width="300" alt="Gộp tin mới"> |
+
+- **Không đụng vào tài khoản Zalo của bạn:** app không đăng nhập Zalo, không quét nhóm, không tự gửi tin. Bạn tự chép, tự gửi.
+- **Đọc ngay trên máy, không cần AI.** Riêng mục "Máy hư, chất lượng" có dùng AI: cần key của bạn, và tin được gửi sang Google hoặc Anthropic.
+- ⏰ Cuối chiều nhắc hồ sơ nào nên hỏi lại, kèm tin soạn sẵn. HR được nhắc báo lịch phỏng vấn trước 1 ngày và trước 2 giờ.
+- 🔎 Việc lấy từ biên bản họp kèm tên tệp và câu gốc để bạn kiểm lại.
+
+▶️ [Video Gom Tin Zalo, 77 giây](video/gom-tin-zalo-1.1.mp4). *Tên và tin trong ảnh, video đều bịa. Công cụ độc lập, không phải sản phẩm của Zalo.*
 
 ## Cài trong 4 bước — hoặc không cần cài
-1. Tải tệp `MorningCareerBrief-1.0.0.zip` ở trang [Releases](https://github.com/hoangdaohuy/MorningCareerBrief/releases/latest).
+1. Tải tệp `MorningCareerBrief-1.1.0.zip` ở trang [Releases](https://github.com/hoangdaohuy/MorningCareerBrief/releases/latest).
 2. Chuột phải vào tệp, chọn **Extract All** (Giải nén).
 3. Mở `MorningCareerBrief-Setup.exe`.
 4. Windows báo "Windows protected your PC" vì app **chưa ký số**: đối chiếu SHA-256 ghi ở trang Releases, nếu khớp và bạn đồng ý thì bấm **More info → Run anyway**.
@@ -37,10 +54,12 @@ Công ty đã cho dùng Copilot, Gemini, ChatGPT hoặc Claude thì bạn tự l
 - CV và dữ liệu lưu trên máy bạn.
 - Đọc thư là tuỳ chọn, hiện chỉ hỗ trợ **Gmail cá nhân**, bằng mật khẩu ứng dụng của Google (bạn thu hồi được bất cứ lúc nào).
 - AI là tuỳ chọn. Khi bật, nội dung liên quan được gửi sang nhà cung cấp AI. Đừng đưa tài liệu mật hay thư công ty vào.
-- App không tự đăng bài, không tự nộp đơn.
+- App không tự đăng bài, không tự nộp đơn, không kết nối Zalo.
+- Bật "Tự nhận tin vừa sao chép" (mặc định tắt) thì app chỉ giữ đoạn tin nhóm vừa chép trong bộ nhớ tối đa 10 phút, không ghi xuống máy.
 - Chi tiết: [PRIVACY.md](PRIVACY.md)
 
 ## Giới hạn (nói trước)
+- Gom Tin Zalo vẫn có lúc đọc sai. Câu nào không chắc app ghi "Cần xem", chỗ quan trọng bạn hãy liếc lại câu gốc.
 - Tự điền từ CV cũ là đoán, cần soát lại. Không đọc được CV dạng ảnh.
 - So CV chỉ đếm từ khoá, không phải khả năng trúng tuyển.
 - Việc làm vào bản tin qua email thông báo bạn đăng ký; app không tự lấy tin từ trang tuyển dụng.
