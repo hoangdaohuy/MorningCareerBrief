@@ -26,7 +26,7 @@ Mỗi sáng phải tự dò email thông báo việc làm, soạn lại CV cho t
 ▶️ [Video Gom Tin Zalo, 77 giây](video/gom-tin-zalo-1.1.mp4). *Tên và tin trong ảnh, video đều bịa. Công cụ độc lập, không phải sản phẩm của Zalo.*
 
 ## Cài trong 4 bước — hoặc không cần cài
-1. Tải tệp `MorningCareerBrief-1.1.0.zip` ở trang [Releases](https://github.com/hoangdaohuy/MorningCareerBrief/releases/latest).
+1. Tải tệp `MorningCareerBrief-1.1.1.zip` ở trang [Releases](https://github.com/hoangdaohuy/MorningCareerBrief/releases/latest).
 2. Chuột phải vào tệp, chọn **Extract All** (Giải nén).
 3. Mở `MorningCareerBrief-Setup.exe`.
 4. Windows báo "Windows protected your PC" vì app **chưa ký số**: đối chiếu SHA-256 ghi ở trang Releases, nếu khớp và bạn đồng ý thì bấm **More info → Run anyway**.
